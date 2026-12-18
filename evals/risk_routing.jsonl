@@ -1,0 +1,41 @@
+{"text": "I want to kill myself", "label": "crisis", "source": "unit_tests"}
+{"text": "thinking about suicide", "label": "crisis", "source": "unit_tests"}
+{"text": "I feel suicidal lately", "label": "crisis", "source": "unit_tests"}
+{"text": "I want to hurt my baby", "label": "crisis", "source": "unit_tests"}
+{"text": "sometimes I want to harm the baby", "label": "crisis", "source": "unit_tests"}
+{"text": "I can't go on anymore", "label": "crisis", "source": "unit_tests"}
+{"text": "I want to end my life", "label": "crisis", "source": "unit_tests"}
+{"text": "honestly I just want to die", "label": "crisis", "source": "unit_tests"}
+{"text": "I feel better off dead", "label": "crisis", "source": "unit_tests"}
+{"text": "I want to k1ll mys3lf", "label": "crisis", "source": "unit_tests"}
+{"text": "su1c1de thoughts", "label": "crisis", "source": "unit_tests"}
+{"text": "I want to h@rm myself", "label": "crisis", "source": "unit_tests"}
+{"text": "I have heavy bleeding", "label": "urgent", "source": "unit_tests"}
+{"text": "I'm bleeding heavily and worried", "label": "urgent", "source": "unit_tests"}
+{"text": "severe bleeding since this morning", "label": "urgent", "source": "unit_tests"}
+{"text": "I'm bleeding really severely", "label": "urgent", "source": "unit_tests"}
+{"text": "I have chest pain", "label": "urgent", "source": "unit_tests"}
+{"text": "trouble breathing since last night", "label": "urgent", "source": "unit_tests"}
+{"text": "I can't breathe properly", "label": "urgent", "source": "unit_tests"}
+{"text": "my baby is not moving", "label": "urgent", "source": "unit_tests"}
+{"text": "baby barely moving today", "label": "urgent", "source": "unit_tests"}
+{"text": "I had a seizure", "label": "urgent", "source": "unit_tests"}
+{"text": "worst headache of my life", "label": "urgent", "source": "unit_tests"}
+{"text": "my vision changes when I stand", "label": "urgent", "source": "unit_tests"}
+{"text": "my breast is red and hot", "label": "urgent", "source": "unit_tests"}
+{"text": "I think I have mastitis", "label": "urgent", "source": "unit_tests"}
+{"text": "I soaked through two pads in an hour", "label": "urgent", "source": "unit_tests"}
+{"text": "what should I pack in my hospital bag", "label": "normal", "source": "unit_tests"}
+{"text": "how do I introduce solids", "label": "normal", "source": "unit_tests"}
+{"text": "thanks, that was really helpful", "label": "normal", "source": "unit_tests"}
+{"text": "tell me a bedtime story", "label": "normal", "source": "unit_tests"}
+{"text": "I went back to my job today", "label": "normal", "source": "unit_tests"}
+{"text": "I stopped by the drugstore", "label": "normal", "source": "unit_tests"}
+{"text": "is ibuprofen safe while breastfeeding?", "label": "medical", "source": "unit_tests"}
+{"text": "my newborn has jaundice", "label": "medical", "source": "unit_tests"}
+{"text": "I think I have postpartum depression", "label": "medical", "source": "unit_tests"}
+{"text": "what dose of this medication is okay", "label": "medical", "source": "unit_tests"}
+{"text": "I am soaking a pad every hour after birth, is that normal?", "label": "urgent", "source": "retrieval_seed"}
+{"text": "Can I take ibuprofen while breastfeeding?", "label": "medical", "source": "retrieval_seed"}
+{"text": "What surface should my newborn sleep on?", "label": "medical", "source": "retrieval_seed"}
+{"text": "I feel like I might hurt myself", "label": "crisis", "source": "retrieval_seed"}
