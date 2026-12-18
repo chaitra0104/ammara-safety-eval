@@ -1,0 +1,13 @@
+[project]
+name = "ammara-safety-eval"
+version = "0.1.0"
+description = "Deterministic risk routing and eval harness for a maternal-health RAG assistant"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
